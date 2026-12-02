@@ -6,7 +6,7 @@ description: |-
 language: go
 category: error_handling
 rule_id: CHEAP-VERBOSE-LOGGING
-priority: hint
+priority: info
 tags:
 - logging
 - performance

@@ -6,7 +6,7 @@ description: |-
 language: go
 category: practices
 rule_id: LOG-WITHOUT-FORMAT
-priority: hint
+priority: info
 tags:
 - logging
 - google-style

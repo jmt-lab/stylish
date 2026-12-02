@@ -7,7 +7,7 @@ description: |-
 language: language-agnostic
 category: organization
 rule_id: LIMIT-FILE-SIZE
-priority: hint
+priority: info
 tags:
 - files
 - maintainability

@@ -7,7 +7,7 @@ description: |-
 language: go
 category: declarations
 rule_id: SIZE-HINTS-WHEN-MEASURED
-priority: hint
+priority: info
 tags:
 - performance
 - allocation

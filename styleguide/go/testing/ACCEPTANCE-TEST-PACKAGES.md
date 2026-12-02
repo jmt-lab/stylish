@@ -8,7 +8,7 @@ description: |-
 language: go
 category: testing
 rule_id: ACCEPTANCE-TEST-PACKAGES
-priority: hint
+priority: info
 tags:
 - testing
 - acceptance

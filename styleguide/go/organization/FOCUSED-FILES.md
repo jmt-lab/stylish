@@ -8,7 +8,7 @@ description: |-
 language: go
 category: organization
 rule_id: FOCUSED-FILES
-priority: hint
+priority: info
 tags:
 - files
 - packages

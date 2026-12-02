@@ -8,7 +8,7 @@ description: |-
 language: go
 category: testing
 rule_id: FAILURE-DETAIL-LEVEL
-priority: hint
+priority: info
 tags:
 - testing
 - failure-messages

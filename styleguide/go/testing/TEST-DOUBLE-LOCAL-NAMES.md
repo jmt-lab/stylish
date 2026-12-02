@@ -6,7 +6,7 @@ description: |-
 language: go
 category: testing
 rule_id: TEST-DOUBLE-LOCAL-NAMES
-priority: hint
+priority: info
 tags:
 - testing
 - test-doubles

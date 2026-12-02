@@ -6,7 +6,7 @@ description: |-
 language: python
 category: organization
 rule_id: LIMIT-MODULE-SIZE
-priority: hint
+priority: info
 tags:
 - modules
 - maintainability

@@ -6,7 +6,7 @@ description: |-
 language: go
 category: error_handling
 rule_id: PANIC-UNREACHABLE
-priority: hint
+priority: info
 tags:
 - panic
 - control-flow
